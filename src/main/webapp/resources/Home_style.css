@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+body{
+  background-color: #f9f9f9; 
+  color: #121212;
+  margin: 0;
+  padding: 0;
+}
+
+.head {
+	padding: 20px;
+	display: flex;
+	background-color: rgb(199, 220, 245);
+	justify-content: center;
+	gap: 25px;
+	font-size: 20px;
+}
+
+.head a{
+	text-decoration: none;
+	font-weight: 600;
+	color: #121212;
+	
+}
